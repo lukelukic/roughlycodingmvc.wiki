@@ -50,4 +50,4 @@ _You're working in localhost, and your project is located in localhost/project._
  $config['base_url'] = 'http://localhost/project/';
  $config['root'] = "project";
 ````
-## Thats it! You can start developing. 
+### Thats it! You can start developing. 
