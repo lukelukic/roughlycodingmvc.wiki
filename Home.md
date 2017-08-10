@@ -13,7 +13,7 @@ What you can expect :
 * Pretty URL's
 * Valitron input validation library
 
-## Get Started
+### Get Started
 
 Download files using composer: 
 
