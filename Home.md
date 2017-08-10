@@ -10,3 +10,10 @@ What you can expect :
 * Whoops error handler
 * Monolog logs
 * Easy library loading, both vendor and native
+* Pretty URL's
+* Valitron input validation library
+
+## Get Started
+
+Download files using composer: 
+`composer require rcframework/rcframework`
