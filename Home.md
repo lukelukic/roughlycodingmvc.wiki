@@ -13,3 +13,5 @@ What you can expect :
 * Pretty URL's
 * Valitron input validation library
 
+### [Get started!](https://github.com/lukelukic/roughlycodingmvc/wiki/Getting-started)
+
