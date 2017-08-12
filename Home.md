@@ -13,5 +13,16 @@ What you can expect :
 * Pretty URL's
 * Valitron input validation library
 
-### [Get started!](https://github.com/lukelukic/roughlycodingmvc/wiki/2.-Getting-started)
+## Table of contents
 
+### [Get started!](https://github.com/lukelukic/roughlycodingmvc/wiki/Getting-started)
+
+1. [Get started](https://github.com/lukelukic/roughlycodingmvc/wiki/Getting-started)
+2. [Further configuration](https://github.com/lukelukic/roughlycodingmvc/wiki/Further-configuration)
+3. [Controllers](https://github.com/lukelukic/roughlycodingmvc/wiki/Controllers)
+4. [Models](https://github.com/lukelukic/roughlycodingmvc/wiki/Models)
+5. [Views](https://github.com/lukelukic/roughlycodingmvc/wiki/Views)
+6. [Libraries](https://github.com/lukelukic/roughlycodingmvc/wiki/Libraries)
+7. [Database](https://github.com/lukelukic/roughlycodingmvc/wiki/Database)
+8. [Pretty URL's](https://github.com/lukelukic/roughlycodingmvc/wiki/Pretty-URL's)
+9. [Helpers](https://github.com/lukelukic/roughlycodingmvc/wiki/Helpers)
