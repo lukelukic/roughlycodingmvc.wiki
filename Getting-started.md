@@ -12,19 +12,26 @@ Navigate to :
 rc/system/Helpers/url.php
 ````
 
-Edit `$config['base_url']` to your website's URL. 
+````php
+/*
+    Set base_url to your website's URL
+    Let's say your website is example.com
+*/
+$config['base_url'] = "http://example.com/"
+````
 
 If your website resides inside a subdirectory, in localhost for example, set `$config['root']` to your directory your website is placed in. 
 
 Example : 
 
-_Your website's URL is example.com and it's placed inside PUBLIC_HTML folder, which is your host's root._
-
 ````php
+/*
+    Your website's URL is example.com and it's placed inside PUBLIC_HTML folder, which is your host's root.
+*/
  $config['base_url'] = 'http://example.com/';
  $config['root'] = "";
 ````
-> _Dont' forget to put **/** at the end of your URL when defining `$config['base_url']`._
+> _Dont' forget to put **'/'** at the end of your URL when defining `$config['base_url']`._
 
 Example 2 : 
 
