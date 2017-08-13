@@ -2,7 +2,7 @@
 
 Libraries can be loaded within both **models** and **controllers**. To load a **library**, simply type `$this→loadLibrary(‘LibraryName’);`  inside _controller’s_ or _model’s_ method. 
 
-> To load a library for entire controller/method, load it in it’s `__construct()` method.
+> To load a library for entire controller/model, load it in it’s `__construct()` method.
 
 **Libraries available by framework:**
 1. [Medoo](https://medoo.in/) (Database framework)
@@ -11,7 +11,7 @@ Libraries can be loaded within both **models** and **controllers**. To load a **
 4. [PHPMailer](https://github.com/PHPMailer/PHPMailer)
 
 ### Medoo
-To work with database, we choose to use Medoo framework. Feel free to use your own classes, but if you decide to go with Medoo, please visit their awesome documentation [here](https://medoo.in/doc), or see our examples [here](https://github.com/lukelukic/roughlycodingmvc/wiki/9.-Database).
+To work with database, we choose to use Medoo framework. Feel free to use your own classes, but if you decide to go with Medoo, please visit their awesome documentation [here](https://medoo.in/doc), or see our examples [here](https://github.com/lukelukic/roughlycodingmvc/wiki/Database).
 
 ### FileUpload 
 As its name suggests, this library is dedicated to file upload.
@@ -22,15 +22,15 @@ Load it inside Controller/Model's function typing `$this->loadLibrary('FileUploa
 
 Properties:
 ````php
-$fileTypes; //Expects array: array('.jpg, '.png', '.gif');
-$uploadDirectory; //Your upload directory
-$maxSize; //Max file size in Bytes
+public $fileTypes; //Expects array: array('.jpg, '.png', '.gif');
+public $uploadDirectory; //Your upload directory
+public $maxSize; //Max file size in Bytes
 ````
 
 Methods:
 ````php
-function upload($fileNameAttribute); //Name attribute of your <input type='file'/> tag; returns true or false based on upload's success
-function errors(); //Returns array of upload errors
+public function upload($fileNameAttribute); //Name attribute of your <input type='file'/> tag; returns true or false based on upload's success
+public function errors(); //Returns array of upload errors
 ````
 
 Example: 
@@ -43,7 +43,7 @@ class Upload extends Controller
 {
     public function upload()
     {
-        if(post('upSibmit')) {
+        if(post('upSubmit')) {
             $this->loadLibrary('FileUpload');
             $this->FileUpload->uploadDirectory = rootDir() . "uploads";
             $this->FileUpload->fileTypes = array('.jpg', '.jpeg','.gif', '.png');
