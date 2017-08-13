@@ -51,4 +51,6 @@ Example 2 :
  $config['base_url'] = 'http://localhost/project/';
  $config['root'] = "project";
 ````
+For all the **dependencies** to work (helpers and style) you **MUST** use composer to load packages from **composer.json** file
+
 ### Thats it! You can start developing. 
