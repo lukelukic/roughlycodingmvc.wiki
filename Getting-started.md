@@ -1,10 +1,9 @@
 ### Get Started
 
-Download files using composer: 
+Geting files: 
 
-````console
-$ composer require rcframework/rcframework
-````
+Download **.zip** file and extract it into your server's folder or **clone** it in your local repository.
+
 ### After you got the files, there are few things that need configuration and you're ready to code. 
 
 Navigate to : 
