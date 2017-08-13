@@ -15,7 +15,7 @@ To load **helper** in your application, navigate to:
 $helpers = array('session','whoops','request','monolog');
 ````
 
-> For all helpers to work, You **MUST** pull all the dependencies defined by **composer**
+> For all helpers to work, You **MUST** pull all the dependencies defined by **composer.json** file
 
 Currently, there are 5 available **helpers**:
 1. _URL_
@@ -34,7 +34,7 @@ function baseUrl() // returns your application's url address (http://yourapp.com
 function currentUrl() //returns current URL 
 function previousUrl() //if exists, returns previous URL, else returns false
 function recirect($url) //redirects user to provided URL
-function rootDir() //return your root directory 
+function rootDir() //returns your root directory 
 ````
 
 ### Session
