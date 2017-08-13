@@ -7,11 +7,12 @@ The Model represents data structure. It basically provides data for your applica
 ### Database Model
 
 To create a model that works with database, Your newly created model must extend '**DbModel**'. After extending **DbModel** you are bound to override 4 methods : 
-
-* insertIntoDb()
-* deleteFromDb()
-* updateInDb()
-* selectOne()
+````php
+public function insertIntoDb($dbInstance)
+public function deleteFromDb($dbInstance)
+public function updateInDb($dbInstance)
+public function selectOne($dbInstance)
+````
 
 > This ensures basic database usage. Besides those four, you can create anything you like. If you don’t want to use database or don’t need to override thos methods, you can extend basic **Model**.
 
@@ -33,6 +34,74 @@ class Person extends Model
     public function getFullName()
     {
          return $this->firstName + “, ” + $this->lastName;
+    }
+}
+````
+
+Fully qualified **database model** implementation with **Medoo**: 
+
+````php
+namespace rc\app\Models;
+
+class Person extends DbModel
+{
+    public $id;
+    public $firstName;
+    public $lastName;
+    public $email;
+
+    public function insertIntoDb($db)
+    {
+        $db->insert('person', [
+            'first_name' => $this->firstName,
+            'last_name' => $this->lastName,
+            'email' => $this->email,
+            'city_id' => 2
+        ]);
+        return $db->id() ? $db->id() : $db->error();
+    }
+
+    public function deleteFromDb($db)
+    {
+        $result =  $db->delete('person', [
+            'id[=]' => $this->id
+        ]);
+        return $result->rowCount();
+    }
+
+    public function updateInDb($db)
+    {
+        $result = $db->update('person', [
+            'first_name' => $this->firstName,
+            'last_name' => $this->lastName,
+            'email' => $this->email
+        ], [
+            'id[=]' => $this->id
+        ]);
+        return $result->rowCount();
+    }
+
+    public function selectOne($db)
+    {
+        $data = $db->select('person', [
+          'first_name',
+          'last_name',
+          'email',
+          'id'
+        ],[
+          'id[=]' => $this->id
+        ]);
+
+        if($data) {
+            $person = new $this;
+            $person->firstName = $data[0]['first_name'];
+            $person->last_name = $data[0]['last_name'];
+            $person->email = $data[0]['email'];
+            $person->id = $data[0]['id'];
+            return $person;
+        } else {
+            return false;
+        }
     }
 }
 ````
