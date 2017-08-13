@@ -20,7 +20,14 @@ rc/system/Helpers/url.php
 $config['base_url'] = "http://example.com/"
 ````
 
-If your website resides inside a subdirectory, in localhost for example, set `$config['root']` to your directory your website is placed in. 
+````php
+/*
+    Your website's ROOT directory.
+    Leave empty if your website is in host's root directory.
+    If you are using subdirectory, change the parameter to its name    
+*/
+$config['root'] = ""
+````
 
 Example : 
 
@@ -35,9 +42,12 @@ Example :
 
 Example 2 : 
 
-_You're working in localhost, and your project is located in localhost/project._
-
 ````php
+
+/*
+    You're working in localhost, and your project is located in localhost/project.
+*/
+
  $config['base_url'] = 'http://localhost/project/';
  $config['root'] = "project";
 ````
