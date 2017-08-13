@@ -23,5 +23,5 @@ What you can expect :
 ### 5. [Views](https://github.com/lukelukic/roughlycodingmvc/wiki/Views)
 ### 6. [Libraries](https://github.com/lukelukic/roughlycodingmvc/wiki/Libraries)
 ### 7. [Database](https://github.com/lukelukic/roughlycodingmvc/wiki/Database)
-### 8. [Pretty URL's](https://github.com/lukelukic/roughlycodingmvc/wiki/Pretty-URL's)
+### 8. [URL](https://github.com/lukelukic/roughlycodingmvc/wiki/URL)
 ### 9. [Helpers](https://github.com/lukelukic/roughlycodingmvc/wiki/Helpers)
