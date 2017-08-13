@@ -3,7 +3,7 @@
 RoughlyCoding is based on MVC pattern. To learn more about MVC pattern , visit this [link](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). 
 
 What you can expect : 
-* Lightweight PHP framework weighting only 1.1mb
+* Lightweight PHP framework weighting less than 500kB
 * Completely free
 * PSR 1,2 and 4 coding standards
 * Medoo database framework
@@ -14,7 +14,6 @@ What you can expect :
 * Valitron input validation library
 
 ## Table of contents
-
 
 
 ### 1. [Get started](https://github.com/lukelukic/roughlycodingmvc/wiki/Getting-started)
