@@ -12,7 +12,7 @@ Change it:
 $config['default_controller'] = "yourDefaultController";
 ````
 
-**2. Setting the environment** 
+**2. Setting up the environment** 
 
 There are two types of environments
 1. ****Development****
