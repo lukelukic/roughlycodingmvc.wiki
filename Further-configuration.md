@@ -12,16 +12,33 @@ Change it:
 $config['default_controller'] = "yourDefaultController";
 ````
 
-**2. Error reporting** 
+**2. Setting the environment** 
 
-By default, error reporting is set to 'E_ALL'. If you're not familiar with php's error reporting levels, please visit [this page](http://php.net/manual/en/function.error-reporting.php).
+There are two types of environments
+1. ****Development****
+2. **Production**
+
+**Development**:
+ Basically, this is the environment you will be developing in. It will both show and log errors for you.
+
+**Production**:
+This environment is meant to be used when your application is published. Errors will still be logged, but the user will not be notified about them.
 
 Change it: 
 
 `rc/system/config/config.php` 
 
 ````php
-error_reporting(E_LEVEL);
+
+/*
+   Environment types:
+   DEV - for development
+   PROD - for production
+
+   By default, it's setup for development.
+*/
+
+$config['environment'] = DEV;
 ````
 
 **3. Loading helpers**
