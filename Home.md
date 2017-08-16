@@ -24,3 +24,4 @@ What you can expect :
 ### 7. [Database](https://github.com/lukelukic/roughlycodingmvc/wiki/Database)
 ### 8. [URL](https://github.com/lukelukic/roughlycodingmvc/wiki/URL)
 ### 9. [Helpers](https://github.com/lukelukic/roughlycodingmvc/wiki/Helpers)
+### 10. [Error handling](https://github.com/lukelukic/roughlycodingmvc/wiki/Error-handling)
