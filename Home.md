@@ -8,7 +8,6 @@ What you can expect :
 * PSR 1,2 and 4 coding standards
 * Medoo database framework
 * Whoops error handler
-* Monolog logs
 * Easy library loading, both vendor and native
 * Pretty URL's
 * Valitron input validation library
